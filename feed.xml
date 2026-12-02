@@ -240,5 +240,14 @@
       <itunes:duration>00:11:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Los $500 perdidos ¿hay que devolverlos (Vayeshev) bet din de Rab Joshua Hilu</title>
+      <description>Los $500 perdidos ¿hay que devolverlos (Vayeshev) bet din de Rab Joshua Hilu</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-hilu/Los%20%24500%20perdidos%20%C2%BFhay%20que%20devolverlos%20%28Vayeshev%29%20bet%20din%20de%20Rab%20Joshua%20Hilu.mp3" length="11286773" type="audio/mpeg"/>
+      <guid isPermaLink="false">Los $500 perdidos ¿hay que devolverlos (Vayeshev) bet din de Rab Joshua Hilu.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 22:43:29 -0000</pubDate>
+      <itunes:duration>00:11:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

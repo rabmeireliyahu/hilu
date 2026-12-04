@@ -249,5 +249,14 @@
       <itunes:duration>00:11:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Parashat Vayeshev - La segunda oportunidad! Rab Joshua Hilu</title>
+      <description>Parashat Vayeshev - La segunda oportunidad! Rab Joshua Hilu</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-hilu/Parashat%20Vayeshev%20-%20La%20segunda%20oportunidad%21%20Rab%20Joshua%20Hilu.mp3" length="15486998" type="audio/mpeg"/>
+      <guid isPermaLink="false">Parashat Vayeshev - La segunda oportunidad! Rab Joshua Hilu.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 14:14:18 -0000</pubDate>
+      <itunes:duration>00:16:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

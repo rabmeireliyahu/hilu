@@ -258,5 +258,14 @@
       <itunes:duration>00:16:07</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>januká - el sevivón de oro! Rab Joshua Hilu en #SoundCloud</title>
+      <description>januká - el sevivón de oro! Rab Joshua Hilu en #SoundCloud</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-hilu/januk%C3%A1%20-%20el%20seviv%C3%B3n%20de%20oro%21%20Rab%20Joshua%20Hilu%20en%20%23SoundCloud.mp3" length="11099110" type="audio/mpeg"/>
+      <guid isPermaLink="false">januká - el sevivón de oro! Rab Joshua Hilu en #SoundCloud.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 19:08:18 -0000</pubDate>
+      <itunes:duration>00:11:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

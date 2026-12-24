@@ -303,5 +303,14 @@
       <itunes:duration>00:09:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Parashat vayeji - El precio de complacer a los demás Rab Joshua Hilu</title>
+      <description>Parashat vayeji - El precio de complacer a los demás Rab Joshua Hilu</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-hilu/Parashat%20vayeji%20-%20El%20precio%20de%20complacer%20a%20los%20dem%C3%A1s%20Rab%20Joshua%20Hilu.mp3" length="12233366" type="audio/mpeg"/>
+      <guid isPermaLink="false">Parashat vayeji - El precio de complacer a los demás Rab Joshua Hilu.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 13:05:19 -0000</pubDate>
+      <itunes:duration>00:12:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

@@ -312,5 +312,14 @@
       <itunes:duration>00:12:44</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>la biblioteca del hotel (shemot) - bet din Rab Joshua Hilu</title>
+      <description>la biblioteca del hotel (shemot) - bet din Rab Joshua Hilu</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-hilu/la%20biblioteca%20del%20hotel%20%28shemot%29%20-%20bet%20din%20Rab%20Joshua%20Hilu.mp3" length="9731149" type="audio/mpeg"/>
+      <guid isPermaLink="false">la biblioteca del hotel (shemot) - bet din Rab Joshua Hilu.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 14:30:29 -0000</pubDate>
+      <itunes:duration>00:10:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>

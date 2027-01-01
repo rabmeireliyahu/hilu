@@ -321,5 +321,14 @@
       <itunes:duration>00:10:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Parashat Shemot – La libertad de ser uno mismo Rab Joshua Hilu</title>
+      <description>Parashat Shemot – La libertad de ser uno mismo Rab Joshua Hilu</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-hilu/Parashat%20Shemot%20%E2%80%93%20La%20libertad%20de%20ser%20uno%20mismo%20Rab%20Joshua%20Hilu.mp3" length="9935510" type="audio/mpeg"/>
+      <guid isPermaLink="false">Parashat Shemot – La libertad de ser uno mismo Rab Joshua Hilu.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 01:26:44 -0000</pubDate>
+      <itunes:duration>00:10:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
